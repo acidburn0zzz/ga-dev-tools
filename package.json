@@ -22,7 +22,7 @@
     "babel-preset-stage-0": "^6.16.0",
     "babel-plugin-dynamic-import-system-import": "^1.0.0",
     "camelcase": "^3.0.0",
-    "chart.js": "1.1.1",
+    "chart.js": "2.9.4",
     "core-js": "^2.4.1",
     "create-output-stream": "0.0.1",
     "css-loader": "^0.26.1",
@@ -33,7 +33,7 @@
     "eslint-plugin-babel": "^4.1.1",
     "eslint-plugin-react": "^7.0.1",
     "fixed-data-table-2": "^0.7.6",
-    "glob": "^7.1.1",
+    "glob": "^15.0.9",
     "gulp": "^3.9.1",
     "gulp-concat": "^2.6.0",
     "gulp-eslint": "^3.0.1",
@@ -47,7 +47,7 @@
     "gulp-sourcemaps": "^2.2.0",
     "gulp-uglify": "^2.0.0",
     "gulp-util": "^3.0.7",
-    "highlight.js": "^9.7.0",
+    "highlight.js": "^11.13.0",
     "idb-keyval": "^2.3.0",
     "imagemin-pngquant": "^5.0.0",
     "javascript-api-utils": "googleanalytics/javascript-api-utils#0.6.0",
@@ -80,7 +80,7 @@
     "style-loader": "^0.13.1",
     "svg4everybody": "^2.1.0",
     "tti-polyfill": "github:deepanjanroy/tti-polyfill#npmify",
-    "uuid": "^2.0.3",
+    "uuid": "^14.0.3",
     "webpack": "^2.3.3"
   }
 }
